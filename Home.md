@@ -2,9 +2,13 @@
     TuTu
 ## Team 
 [徐进](https://github.com/yunyao128) 826529653@qq.com Product Owner
+
 [王念](https://github.com/Janliy1212) 751441271@qq.com Scrum master
+
 [黎怡](https://github.com/lysunshine222) zoe9828@qq.com  Team leader
+
 [齐越彬](https://github.com/Cristiano1992)  436059485@qq.com Team member
+
 [张逸帆](https://github.com/EFan1995) 1832751802@qq.com Team member
 
 ## Short description of the app
