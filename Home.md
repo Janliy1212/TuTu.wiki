@@ -29,6 +29,8 @@
 [Draft](https://github.com/Janliy1212/TuTu/tree/master/draft)
 ## Demo & Retrospectives
 [Design](https://github.com/Janliy1212/TuTu/tree/master/interface)
+## Testing
+[Testing](https://github.com/Janliy1212/TuTu/blob/master/测试文档.docx)
 ## Communications
 
    TencentQQ,Winxin,E-mail
