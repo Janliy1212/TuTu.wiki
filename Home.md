@@ -33,7 +33,7 @@
 [Testing](https://github.com/Janliy1212/TuTu/blob/master/测试文档.docx)
 ## Communications
 
-   TencentQQ,Winxin,E-mail
+   TencentQQ , Winxin , E-mail
 
 ## Tools
 
