@@ -24,7 +24,7 @@
 ## Scrum Meeting
 [Scrum meeting](https://github.com/Janliy1212/TuTu/tree/master/Scrum%20meeting)
 ## Process description
-[Software Process Reflection]
+[Software Process Reflection](https://github.com/Janliy1212/TuTu/blob/master/SoftwareProcessReflection.docx)
 ## Architecture &Design
 [Draft](https://github.com/Janliy1212/TuTu/tree/master/draft)
 ## Demo & Retrospectives
